@@ -1,0 +1,15 @@
+{
+  "name": "kidguard-wake-server",
+  "version": "1.0.0",
+  "description": "FCM wake endpoint for KidGuard on Firebase Spark plan",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.0.0"
+  }
+}
